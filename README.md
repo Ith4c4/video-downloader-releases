@@ -27,9 +27,9 @@ Baixe vídeos e músicas de mais de mil sites no Windows, sem linha de comando: 
 
 Baixe na [página de downloads](../../releases/latest) (em **Assets**). Há duas opções:
 
-- **Instalador** (`VideoDownloader-0.1.2-instalador.exe`): dois cliques e pronto. Instala só para o seu usuário, sem
+- **Instalador** (`VideoDownloader-…-instalador.exe`): dois cliques e pronto. Instala só para o seu usuário, sem
   pedir senha de administrador, e cria atalhos no menu Iniciar e (se quiser) na área de trabalho.
-- **Versão portátil** (`VideoDownloader-0.1.2-portatil.zip`): descompacte onde quiser (até num pendrive) e abra
+- **Versão portátil** (`VideoDownloader-…-portatil.zip`): descompacte onde quiser (até num pendrive) e abra
   `VideoDownloader.exe`. Configurações e histórico ficam na pasta `data`, ao lado do programa.
 
 **Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador".** Isso acontece porque o app não tem
@@ -63,7 +63,7 @@ autorização do autor) e respeite os termos de uso de cada site.
 Cada arquivo tem um `.sha256` ao lado. No PowerShell:
 
 ```powershell
-Get-FileHash .\VideoDownloader-0.1.2-instalador.exe
+Get-FileHash .\VideoDownloader-<versão>-instalador.exe
 ```
 
 O valor deve ser igual ao do arquivo `.sha256` correspondente.
