@@ -35,6 +35,11 @@ Baixe na [página de downloads](../../releases/latest) (em **Assets**). Há duas
 **Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador".** Isso acontece porque o app não tem
 uma assinatura digital paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
+**Bloqueado sem a opção "Executar assim mesmo"?** É o **Controle Inteligente de Aplicativos** (Smart App Control), que
+vem ligado em alguns PCs com Windows 11 e bloqueia todo programa sem assinatura digital paga. Ele pode ser desligado
+em **Segurança do Windows → Controle de aplicativos e navegador → Controle Inteligente de Aplicativos**. É uma
+proteção do Windows: a decisão de desligar é sua.
+
 ## Como usar
 
 1. Copie o link do vídeo (no navegador) e clique em **Colar**, ou cole com `Ctrl+V`.
