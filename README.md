@@ -14,9 +14,10 @@ Baixe vídeos e músicas de mais de mil sites no Windows, sem linha de comando: 
 - Progresso com velocidade e tempo restante; dá para cancelar a qualquer momento.
 - Ao abrir, mostra uma tela de carregamento na hora; abrir de novo só traz a janela que já está aberta.
 - **Histórico** com busca: abrir o arquivo, abrir a pasta, baixar de novo ou remover.
-- **Se atualiza sozinho:** avisa quando há uma versão nova do app e, com um clique, fecha, atualiza e abre de
-  novo, mantendo configurações e histórico. Também atualiza o yt-dlp (o motor de download), para continuar
-  funcionando quando os sites mudam.
+- **Se atualiza sozinho:** uma vez por dia confere se há versão nova do app e do yt-dlp (o motor de download,
+  que mantém os downloads funcionando quando os sites mudam). Se houver, baixa sem perguntar e a atualização
+  entra quando você fecha o app, mantendo configurações e histórico. Em Configurações → Sobre, **Verificar
+  atualizações** aplica na hora (o app reabre sozinho).
 - Tudo já vem junto (FFmpeg incluído): não precisa instalar mais nada.
 
 | Baixando | Histórico | Configurações |
