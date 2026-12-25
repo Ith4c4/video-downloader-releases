@@ -10,6 +10,10 @@ Baixe vídeos e músicas de mais de mil sites no Windows, sem linha de comando: 
 ## O que ele faz
 
 - **Vídeo em MP4** (com áudio) na qualidade que você escolher, de 360p até 4K, ou **só o áudio em MP3**.
+- **Transcrição (legenda) que o site oferece:** ao buscar, mostra se há legenda, em quais idiomas e se é do autor
+  ou automática. Baixa junto com o vídeo ou o MP3, ou só a transcrição, em **.txt** (texto corrido, para ler) ou
+  **.srt** (com os tempos), ao lado do arquivo e com o mesmo nome. A legenda automática do YouTube vem limpa, sem
+  os trechos repetidos. O app **não transcreve** vídeos sem legenda: só baixa a que o site já oferece.
 - Mostra título, canal, duração e miniatura antes de baixar.
 - Progresso com velocidade e tempo restante; dá para cancelar a qualquer momento.
 - Ao abrir, mostra uma tela de carregamento na hora; abrir de novo só traz a janela que já está aberta.
@@ -45,7 +49,8 @@ proteção do Windows: a decisão de desligar é sua.
 
 1. Copie o link do vídeo (no navegador) e clique em **Colar**, ou cole com `Ctrl+V`.
 2. Clique em **Buscar**: aparecem a miniatura e as informações.
-3. Escolha **Vídeo** ou **Somente áudio** e a qualidade.
+3. Escolha **Vídeo**, **Somente áudio** ou **Só transcrição** e a qualidade. Para levar a transcrição junto,
+   marque **Incluir** na linha Transcrição e escolha o idioma e o formato (TXT ou SRT).
 4. Clique em **Baixar agora**. Ao terminar, use **Abrir arquivo** ou **Mostrar na pasta**.
 
 A pasta de destino e as qualidades padrão mudam em **Configurações** (ícone de engrenagem).
